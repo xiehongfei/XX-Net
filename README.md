@@ -25,6 +25,8 @@ Links
 
 * Issues :  https://github.com/XX-net/XX-Net/issues?q=sort:updated-desc+is:open
 
+* Playwright + Cursor integration guide: ./PLAYWRIGHT_CURSOR_INTEGRATION.md
+
 
 Help
 -----
